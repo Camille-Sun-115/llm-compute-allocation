@@ -1,0 +1,76 @@
+﻿model,comparability,c1_name_matches,closest_c1_max_task_difference,loss_source_mentions_training_loss
+EleutherAI/pythia-160m,"High (same model, same validation set)",1,0.0,False
+EleutherAI/pythia-410m,"High (same model, same validation set)",1,0.0,False
+EleutherAI/pythia-1b,"High (same model, same validation set)",1,0.0,False
+EleutherAI/pythia-1.4b,"High (same model, same validation set)",1,0.0,False
+EleutherAI/pythia-2.8b,"High (same model, same validation set)",1,0.0,False
+EleutherAI/pythia-6.9b,"High (same model, same validation set)",1,0.0,False
+EleutherAI/pythia-12b,"High (same model, same validation set)",1,0.0,False
+meta-llama/Meta-Llama-3-8B,"Medium (different validation set, approximate)",1,0.0,True
+meta-llama/Llama-2-7b-hf,"Medium (different validation set, approximate)",1,0.0,True
+meta-llama/Llama-3.1-8B,"Medium (different validation set, approximate)",1,0.0,True
+Qwen/Qwen2-0.5B,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2-1.5B,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2-7B,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2.5-0.5B,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2.5-1.5B,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2.5-7B,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2.5-14B,"Medium (different validation set, approximate)",1,0.0,False
+google/gemma-2-2b,"Medium (different validation set, approximate)",2,0.0,False
+google/gemma-2-9b,"Medium (different validation set, approximate)",1,0.0,False
+google/gemma-2-27b,"Medium (different validation set, approximate)",1,0.0,False
+google/gemma-7b,"Medium (different validation set, approximate)",1,0.0,False
+microsoft/phi-2,"Medium (different validation set, approximate)",1,0.0,True
+microsoft/phi-1_5,"Medium (different validation set, approximate)",1,0.0,True
+microsoft/Phi-3-mini-4k-instruct,"Medium (different validation set, approximate)",2,0.0,True
+meta-llama/Meta-Llama-3-70B,"Medium (different validation set, approximate)",1,0.0,True
+meta-llama/Llama-2-13b-hf,"Medium (different validation set, approximate)",1,0.0,True
+meta-llama/Llama-2-70b-hf,"Medium (different validation set, approximate)",1,0.0,True
+mistralai/Mistral-7B-v0.1,"Medium (different validation set, approximate)",1,0.0,False
+mistralai/Mistral-7B-Instruct-v0.2,"Medium (different validation set, approximate)",1,0.0,False
+mistralai/Mixtral-8x7B-v0.1,"Medium (different validation set, approximate)",2,0.0,False
+Qwen/Qwen2.5-32B,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2.5-72B,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2-57B-A14B,"Medium (different validation set, approximate)",1,0.0,False
+01-ai/Yi-6B,"Medium (different validation set, approximate)",1,0.0,True
+01-ai/Yi-34B,"Medium (different validation set, approximate)",1,0.0,True
+tiiuae/falcon-7b,"Medium (different validation set, approximate)",1,0.0,False
+tiiuae/falcon-40b,"Medium (different validation set, approximate)",1,0.0,False
+google/gemma-1.1-2b-it,"Medium (different validation set, approximate)",1,0.0,False
+google/gemma-1.1-7b-it,"Medium (different validation set, approximate)",1,0.0,False
+facebook/opt-1.3b,"Medium (different validation set, approximate)",1,0.0,False
+deepseek-ai/deepseek-llm-7b-base,"Medium (different validation set, approximate)",1,0.0,False
+microsoft/Phi-3-small-8k-instruct,"Medium (different validation set, approximate)",1,0.0,True
+microsoft/Phi-3-medium-4k-instruct,"Medium (different validation set, approximate)",1,0.0,True
+01-ai/Yi-1.5-34B,"Medium (different validation set, approximate)",1,0.0,False
+01-ai/Yi-1.5-34B-32K,"Medium (different validation set, approximate)",1,0.0,False
+01-ai/Yi-1.5-34B-Chat,"Medium (different validation set, approximate)",1,0.0,False
+01-ai/Yi-1.5-34B-Chat-16K,"Medium (different validation set, approximate)",1,0.0,False
+01-ai/Yi-34B-200K,"Medium (different validation set, approximate)",1,0.0,False
+01-ai/Yi-34B-Chat,"Medium (different validation set, approximate)",1,0.0,False
+01-ai/Yi-6B-200K,"Medium (different validation set, approximate)",1,0.0,False
+01-ai/Yi-6B-Chat,"Medium (different validation set, approximate)",1,0.0,False
+EleutherAI/gpt-neox-20b,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2-0.5B-Instruct,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2-1.5B-Instruct,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2-57B-A14B-Instruct,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2-7B-Instruct,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2.5-0.5B-Instruct,"Medium (different validation set, approximate)",2,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2.5-14B-Instruct,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2.5-14B-Instruct-1M,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2.5-32B-Instruct,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2.5-72B-Instruct,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2.5-7B-Instruct,"Medium (different validation set, approximate)",1,0.0,False
+Qwen/Qwen2.5-7B-Instruct-1M,"Medium (different validation set, approximate)",1,0.0,False
+bigscience/bloom-7b1,"Medium (different validation set, approximate)",1,0.0,False
+google/gemma-2-27b-it,"Medium (different validation set, approximate)",1,0.0,False
+google/gemma-2-2b-it,"Medium (different validation set, approximate)",1,0.0,False
+google/gemma-2-2b-jpn-it,"Medium (different validation set, approximate)",2,0.0,False
+google/gemma-2-9b-it,"Medium (different validation set, approximate)",1,0.0,False
+google/gemma-7b-it,"Medium (different validation set, approximate)",1,0.0,False
+meta-llama/Meta-Llama-3-70B-Instruct,"Medium (different validation set, approximate)",1,0.0,False
+meta-llama/Meta-Llama-3-8B-Instruct,"Medium (different validation set, approximate)",2,0.0,False
+microsoft/phi-1,"Medium (different validation set, approximate)",1,0.0,False
+tiiuae/falcon-40b-instruct,"Medium (different validation set, approximate)",1,0.0,False
+tiiuae/falcon-7b-instruct,"Medium (different validation set, approximate)",1,0.0,False

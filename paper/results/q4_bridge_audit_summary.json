@@ -1,0 +1,12 @@
+{
+  "C6_rows": 75,
+  "C6_models_with_C1_name": 75,
+  "C6_models_with_matching_C1_six_scores": 75,
+  "C6_models_with_C1_ambiguous_name": 6,
+  "max_closest_C1_score_difference": 0.0,
+  "C6_loss_source_mentions_training_loss": 13,
+  "C5_C6_shared_models": 43,
+  "C5_C6_shared_models_with_numeric_differences": 0,
+  "C5_C6_max_shared_field_difference": 0.0,
+  "method": "Exact full model-name links; all six task scores cross-checked, nearest same-name evaluation used only for audit; no data replacement or new model fit."
+}

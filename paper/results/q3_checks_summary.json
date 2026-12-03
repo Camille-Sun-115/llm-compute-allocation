@@ -1,0 +1,31 @@
+{
+  "C7_count": 45,
+  "C7_contexts": [
+    2048,
+    4096,
+    8192,
+    32768,
+    131072
+  ],
+  "max_abs_9case_loss_difference": 4.440892098500626e-16,
+  "cost_at_Q0": {
+    "exponential": 558530895.0616904,
+    "power": 1010290600.8280854,
+    "logarithmic": 4083619895.2436256
+  },
+  "increment_cost_Q0_to_1": {
+    "exponential": 3475757039.8656607,
+    "power": 3989709399.1719146,
+    "logarithmic": 712170650.353116
+  },
+  "marginal_cost_at_Q0": {
+    "exponential": 3351185370.3701425,
+    "power": 6027500108.198775,
+    "logarithmic": 2595871571.5034003
+  },
+  "marginal_cost_at_1": {
+    "exponential": 24205727609.564106,
+    "power": 20000000000.0,
+    "logarithmic": 1818181818.1818182
+  }
+}

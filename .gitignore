@@ -1,0 +1,12 @@
+/real_attachments/
+/real_attachments.7z
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mplconfig/
+.deps/
+*.log
+/solution/results/q1_text_audit_examples.json
+.DS_Store
+Thumbs.db
