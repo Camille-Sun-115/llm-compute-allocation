@@ -1,0 +1,11 @@
+method,spearman_vs_final
+equal,1.0
+entropy,0.9285714285714288
+group_equal,1.0
+group_critic,1.0
+primary_arithmetic,1.0
+drop_education,0.8928571428571429
+drop_language,1.0
+drop_cleanliness,1.0
+drop_reference,1.0
+drop_structure,1.0

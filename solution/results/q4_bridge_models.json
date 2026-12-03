@@ -1,0 +1,22 @@
+{
+  "high": {
+    "intercept": -2.4195230801304177,
+    "slope": 0.17282364067980047,
+    "loss_range": [
+      2.0933,
+      2.5978
+    ],
+    "residual_sd": 0.39364136514039005,
+    "slope_on_boundary": false
+  },
+  "medium": {
+    "intercept": 1.119768425909171,
+    "slope": 1.1733781916859405,
+    "loss_range": [
+      1.65,
+      2.84
+    ],
+    "residual_sd": 10.091155365502809,
+    "slope_on_boundary": false
+  }
+}

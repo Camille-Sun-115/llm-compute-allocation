@@ -1,0 +1,9 @@
+{
+  "raw_records": 272505,
+  "unique_records": 261086,
+  "invalid_unique": 19,
+  "duplicate_conflict_keys": 0,
+  "calibration_size": 1197,
+  "Q0_domain_equal": 0.6659958295896203,
+  "note": "Q is an operational index, not a calibrated probability or proven token efficiency."
+}

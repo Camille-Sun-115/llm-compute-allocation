@@ -1,0 +1,13 @@
+kind,horizon_months,technology_trend_retention,frontier_p95,note
+pretrained,12,0.0,56.65406039687585,"Half historical compute growth; scenario band, not confidence interval."
+pretrained,24,0.0,59.4316270860549,"Half historical compute growth; scenario band, not confidence interval."
+pretrained,12,0.5,66.32032485022053,"Half historical compute growth; scenario band, not confidence interval."
+pretrained,24,0.5,76.87986690465041,"Half historical compute growth; scenario band, not confidence interval."
+pretrained,12,1.0,74.79018209994861,"Half historical compute growth; scenario band, not confidence interval."
+pretrained,24,1.0,88.30094468044467,"Half historical compute growth; scenario band, not confidence interval."
+posttrained,12,0.0,57.685735026348425,"Half historical compute growth; scenario band, not confidence interval."
+posttrained,24,0.0,60.44335101520206,"Half historical compute growth; scenario band, not confidence interval."
+posttrained,12,0.5,67.25490762624592,"Half historical compute growth; scenario band, not confidence interval."
+posttrained,24,0.5,77.62030985108134,"Half historical compute growth; scenario band, not confidence interval."
+posttrained,12,1.0,75.57628819846924,"Half historical compute growth; scenario band, not confidence interval."
+posttrained,24,1.0,88.72924012505187,"Half historical compute growth; scenario band, not confidence interval."

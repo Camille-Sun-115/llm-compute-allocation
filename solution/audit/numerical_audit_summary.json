@@ -1,0 +1,25 @@
+{
+  "independent_objective_cases": 45,
+  "all_optimizers_success": true,
+  "max_loss_difference": 2.8823610165318314e-12,
+  "q1_holdout_baseline": {
+    "test_rows": 256,
+    "training_mean_baseline_rmse": 0.2846149798599803,
+    "model_rmse": 0.10914950742925097
+  },
+  "q4_short_horizon_baseline": [
+    {
+      "model": "size_type_only",
+      "test_rows": 243,
+      "rmse": 11.049179484016797,
+      "mae": 9.285176449744245
+    },
+    {
+      "model": "size_time_type",
+      "test_rows": 243,
+      "rmse": 8.382708604234637,
+      "mae": 6.840542169658824
+    }
+  ],
+  "note": "Different implementation and optimizer, same supplied model. Not proof of model validity or long-horizon forecast calibration."
+}

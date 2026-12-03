@@ -1,0 +1,46 @@
+{
+  "critical_context": 30000.0,
+  "contexts": [
+    2048,
+    4096,
+    8192,
+    32768,
+    131072
+  ],
+  "Q0": 0.670454140318544,
+  "mixture_shift": 0.0,
+  "recipe": "Reference mean training recipe; small-model candidate only in transfer sensitivity.",
+  "max_budget_error": 2.220446049250313e-16,
+  "fixed_quality_analytic_check": true,
+  "transition_brackets": [
+    {
+      "cost": "exponential",
+      "from_regime": "baseline",
+      "to_regime": "interior",
+      "C_lower": 7.054802310718631e+18,
+      "C_upper": 8.302175681319769e+18
+    },
+    {
+      "cost": "exponential",
+      "from_regime": "interior",
+      "to_regime": "saturated",
+      "C_lower": 1.8307382802953696e+20,
+      "C_upper": 2.1544346900318778e+20
+    },
+    {
+      "cost": "power",
+      "from_regime": "baseline",
+      "to_regime": "interior",
+      "C_lower": 2.5950242113997427e+19,
+      "C_upper": 3.0538555088334123e+19
+    },
+    {
+      "cost": "power",
+      "from_regime": "interior",
+      "to_regime": "saturated",
+      "C_lower": 6.892612104349681e+19,
+      "C_upper": 8.111308307896889e+19
+    }
+  ],
+  "search": "Unique conditional N optimum; endpoints plus every local Q minimum on 101-point bracketing grid, polished by bounded scalar optimization."
+}

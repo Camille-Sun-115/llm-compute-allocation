@@ -1,0 +1,5 @@
+cost,from_regime,to_regime,C_lower,C_upper
+exponential,baseline,interior,7.054802310718631e+18,8.302175681319769e+18
+exponential,interior,saturated,1.8307382802953696e+20,2.1544346900318778e+20
+power,baseline,interior,2.5950242113997427e+19,3.0538555088334123e+19
+power,interior,saturated,6.892612104349681e+19,8.111308307896889e+19

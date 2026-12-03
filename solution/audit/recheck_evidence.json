@@ -1,0 +1,160 @@
+{
+  "recipe_pairs": [
+    {
+      "table": "train_1m",
+      "rows": 512,
+      "train_recipe_overlap": 512
+    },
+    {
+      "table": "test_1m",
+      "rows": 256,
+      "train_recipe_overlap": 0
+    },
+    {
+      "table": "test_60m",
+      "rows": 256,
+      "train_recipe_overlap": 0
+    },
+    {
+      "table": "test_1B",
+      "rows": 64,
+      "train_recipe_overlap": 0
+    },
+    {
+      "table": "est_10b",
+      "rows": 63,
+      "train_recipe_overlap": 63
+    },
+    {
+      "table": "est_70b",
+      "rows": 63,
+      "train_recipe_overlap": 63
+    }
+  ],
+  "B6_ablation": {
+    "no_quality_rmse": 0.217237145532822,
+    "quality_rmse": 0.0581842346593862,
+    "note": "In-sample semi-synthetic comparison only."
+  },
+  "rolling_holdouts": [
+    {
+      "cutoff_fraction": 0.5,
+      "model": "size_type_only",
+      "train_end": "2024-11-07",
+      "test_end": "2025-03-13",
+      "test_rows": 631,
+      "rmse": 10.793780547360672,
+      "upper_coverage": 0.838351822503962
+    },
+    {
+      "cutoff_fraction": 0.5,
+      "model": "size_time_type",
+      "train_end": "2024-11-07",
+      "test_end": "2025-03-13",
+      "test_rows": 631,
+      "rmse": 8.187280355655458,
+      "upper_coverage": 0.9984152139461173
+    },
+    {
+      "cutoff_fraction": 0.65,
+      "model": "size_type_only",
+      "train_end": "2024-12-28",
+      "test_end": "2025-03-13",
+      "test_rows": 434,
+      "rmse": 11.081308030903955,
+      "upper_coverage": 0.8225806451612904
+    },
+    {
+      "cutoff_fraction": 0.65,
+      "model": "size_time_type",
+      "train_end": "2024-12-28",
+      "test_end": "2025-03-13",
+      "test_rows": 434,
+      "rmse": 8.776015238682604,
+      "upper_coverage": 0.9930875576036866
+    },
+    {
+      "cutoff_fraction": 0.8,
+      "model": "size_type_only",
+      "train_end": "2025-01-27",
+      "test_end": "2025-03-13",
+      "test_rows": 243,
+      "rmse": 11.049179484016797,
+      "upper_coverage": 0.8189300411522634
+    },
+    {
+      "cutoff_fraction": 0.8,
+      "model": "size_time_type",
+      "train_end": "2025-01-27",
+      "test_end": "2025-03-13",
+      "test_rows": 243,
+      "rmse": 8.382708604234637,
+      "upper_coverage": 0.9958847736625515
+    }
+  ],
+  "checks": [
+    {
+      "check": "train_1m: 配比与Loss的ID集合相等且无重复",
+      "passed": true
+    },
+    {
+      "check": "test_1m: 配比与Loss的ID集合相等且无重复",
+      "passed": true
+    },
+    {
+      "check": "1m: 训练检验配方无完全重合",
+      "passed": true
+    },
+    {
+      "check": "test_60m: 配比与Loss的ID集合相等且无重复",
+      "passed": true
+    },
+    {
+      "check": "60m: 训练检验配方无完全重合",
+      "passed": true
+    },
+    {
+      "check": "test_1B: 配比与Loss的ID集合相等且无重复",
+      "passed": true
+    },
+    {
+      "check": "1B: 训练检验配方无完全重合",
+      "passed": true
+    },
+    {
+      "check": "est_10b: 配比与Loss的ID集合相等且无重复",
+      "passed": true
+    },
+    {
+      "check": "est_70b: 配比与Loss的ID集合相等且无重复",
+      "passed": true
+    },
+    {
+      "check": "全部有效样本Q由已输出五组分数独立复算一致",
+      "passed": true
+    },
+    {
+      "check": "全部有效样本冲突标记由五组极差独立复算一致",
+      "passed": true
+    },
+    {
+      "check": "B1无需按参数与token去重丢弃观测",
+      "passed": true
+    },
+    {
+      "check": "B1的16组分散初值均复现原参数",
+      "passed": true
+    },
+    {
+      "check": "B7新增90条在N/D/Q设计点也与B6无重叠",
+      "passed": true
+    },
+    {
+      "check": "B6的360条嵌套记录在B7中数值完全一致",
+      "passed": true
+    }
+  ],
+  "passed": 15,
+  "failed": 0,
+  "note": "Same supplied sources; additional rolling cutoffs are diagnostics, not newly untouched external validation."
+}

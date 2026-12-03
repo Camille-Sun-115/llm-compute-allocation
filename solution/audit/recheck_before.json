@@ -1,0 +1,112 @@
+{
+  "q4_summary.json": {
+    "input_rows": 4576,
+    "selected_rows": 1292,
+    "counts_by_type": {
+      "posttrained": 1113,
+      "pretrained": 179
+    },
+    "license_whitelist": [
+      "afl-3.0",
+      "apache-2.0",
+      "bsd-3-clause-clear",
+      "cc-by-4.0",
+      "cc-by-sa-4.0",
+      "gpl-3.0",
+      "mit",
+      "osl-3.0",
+      "wtfpl"
+    ],
+    "definition": "Explicit license whitelist or exact unique size-consistent Epoch open weights Yes; unknown licenses excluded unless Epoch confirms; merged and continued-pretrained models separately classified and excluded from main fit.",
+    "time_axis": "Leaderboard submission date",
+    "time_start": "2024-06-08",
+    "time_end": "2025-03-13",
+    "C3": {
+      "rows": 4599,
+      "overlap_C1": 4573,
+      "historical_rows": 26,
+      "historical_inconsistent_average": 26,
+      "historical_max_average_discrepancy": 42.333333333333336,
+      "use": "Historical context/sensitivity only; noncomparable historical rows excluded from v2 coefficient fit."
+    },
+    "exact_unique_matches": 106,
+    "reliable_matches": 105,
+    "C4_compute_rows": 393,
+    "C4_complete_matched": 47,
+    "C4_supplemental": {
+      "columns": [
+        "intercept",
+        "log_compute",
+        "log_tokens",
+        "time_years",
+        "posttrained"
+      ],
+      "coef": [
+        -2.4678119123789335,
+        0.3105578639055313,
+        -0.15786453916931795,
+        0.6456479212328976,
+        0.28002280139284896
+      ],
+      "condition_number": 48.3095879011327,
+      "n": 47,
+      "rmse": 6.693778230043971,
+      "mae": 4.968892086176066,
+      "r2": 0.48159858345602435,
+      "spearman": 0.5465583535572923
+    },
+    "compute_log_growth_per_year": 1.1971112712097418,
+    "allocation_exponent": 0.4515221451589986,
+    "coef": {
+      "intercept": -2.85721218157307,
+      "log_N": 0.417618884722105,
+      "time_years": 0.795613889555341,
+      "posttrained": 0.29183697455980445
+    },
+    "coef_ci": [
+      [
+        -3.0533500804354383,
+        0.3706403427450017,
+        0.4719887937709333,
+        0.16963276013230594
+      ],
+      [
+        -2.674314416558852,
+        0.45909335340276086,
+        1.0522378694911199,
+        0.4888877642210456
+      ]
+    ],
+    "temporal_holdout": {
+      "n": 243,
+      "rmse": 8.443338258570945,
+      "mae": 6.895006044459882,
+      "r2": 0.4854926320940529,
+      "spearman": 0.7652043538327608,
+      "frontier_coverage": 0.9958847736625515,
+      "train_end": "2025-01-27",
+      "test_end": "2025-03-13"
+    },
+    "frontier_definition": "Conditional 95th percentile of score via logit mean plus type-specific 95th residual; not absolute maximum.",
+    "limitations": "Only ~9 months of comparable submission history; causal scale/technology separation and calibrated 24-month forecast are not identified; intervals conditional on trend and growth assumptions."
+  },
+  "verification_summary.json": {
+    "passed": 23,
+    "failed": 0
+  },
+  "q4_contribution_decomposition.csv": "kind,early_n,late_n,observed_score_change,scale_points,non_scale_time_points,modeled_change,scale_share,non_scale_share,scale_lo,scale_hi,time_lo,time_hi,scale_share_lo,scale_share_hi,note\npretrained,49,36,-1.5631104795827522,-6.173290618738635,4.4663598190935065,-1.7069307996451286,3.6166027468846798,-2.6166027468846798,-7.012385815156209,-5.048653280193052,2.5425566058725626,5.9807789058743195,1.7175517385402634,20.07161281092505,\"Associative controlled-time decomposition, not identified causal technology effect.\"\nposttrained,223,225,7.008590406105011,-1.151643692071108,8.10156527599657,6.949921583925462,-0.16570599799784147,1.1657059979978415,-1.2975414882211316,-0.9943092530276654,4.59428389396423,10.755719596565696,-0.3140578365459458,-0.11876207007855417,\"Associative controlled-time decomposition, not identified causal technology effect.\"\n",
+  "q4_frontier_forecast.csv": "kind,scenario,horizon_months,forecast_date,N_B,annual_compute_log_growth,frontier_p95,conditional_lo,conditional_hi\npretrained,zero_compute_growth,0,2025-03-13,52.153899999999965,0.0,53.36901939234288,45.88184936961357,60.847126020253704\npretrained,zero_compute_growth,12,2026-03-13,52.153899999999965,0.0,71.7192770909397,59.19304653441291,80.77939863452437\npretrained,zero_compute_growth,24,2027-03-13,52.153899999999965,0.0,84.89248223004438,70.25392607381691,92.34687739933584\npretrained,half_historical_growth,0,2025-03-13,52.153899999999965,0.5985556356048709,53.36901939234288,45.88184936961357,60.847126020253704\npretrained,half_historical_growth,12,2026-03-13,68.33759726421141,0.5985556356048709,73.95142347281023,61.75064920810456,82.51147856639275\npretrained,half_historical_growth,24,2027-03-13,89.5432019435853,0.5985556356048709,87.56564303774624,74.64173461563232,93.79368846370329\npretrained,historical_growth,0,2025-03-13,52.153899999999965,1.1971112712097418,53.36901939234288,45.88184936961357,60.847126020253704\npretrained,historical_growth,12,2026-03-13,89.5432019435853,1.1971112712097418,76.06618428361304,64.24725361925702,84.21874038970809\npretrained,historical_growth,24,2027-03-13,153.73701706506534,1.1971112712097418,89.82251420427644,78.51608417685287,94.96323396327338\nposttrained,zero_compute_growth,0,2025-03-13,34.15559999999994,0.0,54.58933544455887,50.95490996926762,57.95620750475914\nposttrained,zero_compute_growth,12,2026-03-13,34.15559999999994,0.0,72.70497676971871,62.26676679345304,78.90195678948808\nposttrained,zero_compute_growth,24,2027-03-13,34.15559999999994,0.0,85.51179366406707,72.260349044195,91.28860257928956\nposttrained,half_historical_growth,0,2025-03-13,34.15559999999994,0.5985556356048709,54.58933544455887,50.95490996926762,57.95620750475914\nposttrained,half_historical_growth,12,2026-03-13,44.75430671757042,0.5985556356048709,74.8865661572354,64.83739819455428,80.63394118823325\nposttrained,half_historical_growth,24,2027-03-13,58.641861649930675,0.5985556356048709,88.09074492809087,76.441500287125,92.98753394545444\nposttrained,historical_growth,0,2025-03-13,34.15559999999994,1.1971112712097418,54.58933544455887,50.95490996926762,57.95620750475914\nposttrained,historical_growth,12,2026-03-13,58.641861649930675,1.1971112712097418,76.94907163646769,67.31564510757218,82.31362748465462\nposttrained,historical_growth,24,2027-03-13,100.68240457698353,1.1971112712097418,90.26290657578264,80.16531050595178,94.3265762335921\n",
+  "q4_trend_sensitivity.csv": "kind,horizon_months,technology_trend_retention,frontier_p95,note\npretrained,12,0.0,56.164266907117245,\"Half historical compute growth; scenario band, not confidence interval.\"\npretrained,24,0.0,58.9209286834033,\"Half historical compute growth; scenario band, not confidence interval.\"\npretrained,12,0.5,65.60269074292793,\"Half historical compute growth; scenario band, not confidence interval.\"\npretrained,24,0.5,76.06618428361304,\"Half historical compute growth; scenario band, not confidence interval.\"\npretrained,12,1.0,73.95142347281023,\"Half historical compute growth; scenario band, not confidence interval.\"\npretrained,24,1.0,87.56564303774624,\"Half historical compute growth; scenario band, not confidence interval.\"\nposttrained,12,0.0,57.36986363298197,\"Half historical compute growth; scenario band, not confidence interval.\"\nposttrained,24,0.0,60.104564337559616,\"Half historical compute growth; scenario band, not confidence interval.\"\nposttrained,12,0.5,66.70260088795945,\"Half historical compute growth; scenario band, not confidence interval.\"\nposttrained,24,0.5,76.94907163646769,\"Half historical compute growth; scenario band, not confidence interval.\"\nposttrained,12,1.0,74.8865661572354,\"Half historical compute growth; scenario band, not confidence interval.\"\nposttrained,24,1.0,88.09074492809087,\"Half historical compute growth; scenario band, not confidence interval.\"\n",
+  "code_sha256": {
+    "verify_results.py": "a69dcb6ee4fe013355af56553149935edea5feed65c2de279decab4e0fc22e1c",
+    "q1_quality.py": "c84ba4e1770360d1a0774586cb089ea62fa47b4633216e12b4c2f71cffa40dce",
+    "q3_optimize.py": "5b4cb68cabf2c324313813bc610805f58b61e2bfb344335e0cc8b4028387e4cb",
+    "q2_scaling.py": "650315ad3f8e6a9cb299de7b284c7e3aa6ea29e1916f55ca718d02fa22e51b8a",
+    "build_report.py": "1ff696cb5cfb7f758297a3307f5446acc708252413d412e4c1438ba4c94efa6f",
+    "q1_mixture.py": "8015e2bd00e7204f27cdb53df4d60d46250657915345f5c47e0ddbca0d91c915",
+    "common.py": "5f390cec4e9bfd8ccaff75149b6a85235e5edbbfe31091770a6aa7c745820a8d",
+    "run_all.py": "61a29b4b933565e2b0ee2c02805b6dd236ccef95d1dad017c742b4217bfc8c0b",
+    "plot_results.py": "80ec82026957102fa200d515f47c0870b715805775a1c0502209f8d131d4081e",
+    "q4_evolution.py": "661e772a5ac2e3f2643c194df692e98236d1757862647eb56b41c0fc6b6c1783"
+  }
+}

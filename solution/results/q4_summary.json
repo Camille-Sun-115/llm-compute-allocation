@@ -1,0 +1,105 @@
+{
+  "input_rows": 4576,
+  "selected_rows": 1262,
+  "counts_by_type": {
+    "posttrained": 1090,
+    "pretrained": 172
+  },
+  "license_whitelist": [
+    "afl-3.0",
+    "apache-2.0",
+    "bsd-3-clause-clear",
+    "cc-by-4.0",
+    "cc-by-sa-4.0",
+    "gpl-3.0",
+    "mit",
+    "osl-3.0",
+    "wtfpl"
+  ],
+  "definition": "Explicit license whitelist or exact unique size-consistent Epoch open weights Yes; unknown licenses excluded unless Epoch confirms; merged and continued-pretrained models separately classified and excluded from main fit.",
+  "time_axis": "Leaderboard submission date",
+  "time_start": "2024-06-08",
+  "time_end": "2025-03-13",
+  "C3": {
+    "rows": 4599,
+    "overlap_C1": 4573,
+    "historical_rows": 26,
+    "historical_inconsistent_average": 26,
+    "historical_max_average_discrepancy": 42.333333333333336,
+    "use": "Historical context/sensitivity only; noncomparable historical rows excluded from v2 coefficient fit.",
+    "row_crosscheck": {
+      "matched_evaluations": 4573,
+      "C1_unmatched": 3,
+      "C3_leaderboard_unmatched": 0,
+      "max_numeric_difference": 1.4210854715202004e-14,
+      "inconsistent_numeric_rows": 0,
+      "inconsistent_year_rows": 12
+    }
+  },
+  "duplicate_evaluations": {
+    "rows": 158,
+    "models": 79,
+    "eligible_models_excluded": 30,
+    "policy": "Exclude all repeated Model keys; compare first/last eligible rows as sensitivity."
+  },
+  "exact_unique_matches": 106,
+  "reliable_matches": 105,
+  "C4_compute_rows": 393,
+  "C4_complete_matched": 43,
+  "C4_supplemental": {
+    "columns": [
+      "intercept",
+      "log_compute",
+      "log_tokens",
+      "time_years",
+      "posttrained"
+    ],
+    "coef": [
+      -2.3521068856050342,
+      0.3513570642615107,
+      -0.2035176161357912,
+      1.2994042563984811,
+      0.14759859114962567
+    ],
+    "condition_number": 48.71497888801194,
+    "n": 43,
+    "rmse": 6.165925223031724,
+    "mae": 4.7483112331252935,
+    "r2": 0.5809254081492984,
+    "spearman": 0.6633947447900936
+  },
+  "compute_log_growth_per_year": 1.1971112712097418,
+  "allocation_exponent": 0.4515221451589986,
+  "coef": {
+    "intercept": -2.872245148575674,
+    "log_N": 0.4221366648791066,
+    "time_years": 0.8197024765152724,
+    "posttrained": 0.28421972884969404
+  },
+  "coef_ci": [
+    [
+      -3.078949732212657,
+      0.37441038983132524,
+      0.49581206688716356,
+      0.14586601862519813
+    ],
+    [
+      -2.7014295216864546,
+      0.4622287441186857,
+      1.08585225905709,
+      0.4594279144018153
+    ]
+  ],
+  "temporal_holdout": {
+    "n": 243,
+    "rmse": 8.382708604234637,
+    "mae": 6.840542169658825,
+    "r2": 0.4928552185562003,
+    "spearman": 0.76583997248026,
+    "frontier_coverage": 0.9958847736625515,
+    "train_end": "2025-01-27",
+    "test_end": "2025-03-13"
+  },
+  "frontier_definition": "Scenario upper envelope from logit mean plus type-specific 95th residual; not a calibrated conditional 95th percentile or absolute maximum. CSV field frontier_p95 is retained for compatibility.",
+  "limitations": "Only ~9 months of comparable submission history; causal scale/technology separation and calibrated 24-month forecast are not identified; intervals conditional on trend and growth assumptions."
+}

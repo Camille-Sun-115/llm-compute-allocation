@@ -1,0 +1,4 @@
+source,file,records,bad_json,invalid,duplicates
+A1,slimpajama_quality_signal_sample.jsonl.xz,51230,0,18,0
+A2,arxiv_part-6777d8857c6e-000486.jsonl.xz,17523,0,0,1419
+A3,github_part-6777d8857c6e-000275.jsonl.xz,203752,0,1,10000

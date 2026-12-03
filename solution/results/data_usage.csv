@@ -1,0 +1,18 @@
+编号,实际用途,证据性质,实现
+A1,全量质量与原文核验,观测标注,q1_quality.py
+A2/A3,扩展集全量评分与对照,观测标注,q1_quality.py
+A4/A5,512组配方训练与内部验证,观测标注,q1_mixture.py
+A6–A11,1M/60M/1B 独立检验,观测标注,q1_mixture.py
+A12–A15,10B/70B 外推排序敏感性,估算，配方为子集,q1_mixture.py
+A16,域映射及未知映射插补,参考,q1_mixture.py
+B1,主标度律拟合和分组检验,观测标注,q2_scaling.py
+B2,族外直接迁移检验,半合成,q2_scaling.py
+B4/B5,跨族、文献验证,来源及验证集混合,q2_scaling.py
+B6/B7,质量标定、B7新增ID检验,半合成,q2_scaling.py
+B9/B10,大参数元数据与估算外推,公开元数据/估算,q2_scaling.py
+C1,六维评分、类型、许可和日期,观测标注,q4_evolution.py
+C3,重叠、历史范围和可比性审计,混合,q4_evolution.py
+C4,开放权重、算力、数据量与规模验证,公开元数据,q4_evolution.py
+C6,分层 Loss–Benchmark 桥接,高可比/中可比,q4_evolution.py
+C7,上下文实际取值,公开架构元数据,q3_optimize.py
+C8,全目录逐任务 BBH 聚合,观测标注,q4_evolution.py
